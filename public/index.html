@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Souk | IT Software Services</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #0b3d91; color: #fff;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; }
+    h1 { font-size: 3rem; margin: 0; }
+    p { opacity: .85; }
+    #status { margin-top: 20px; padding: 8px 16px; background: #fff; color: #0b3d91; border-radius: 6px; display: inline-block; }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>E-Souk</h1>
+    <p>IT Software Services &middot; Code Today, A Better Tomorrow</p>
+    <p>Test page - the real website is coming soon.</p>
+    <div id="status">Checking server...</div>
+  </div>
+  <script>
+    fetch('/api/health')
+      .then(r => r.json())
+      .then(d => { document.getElementById('status').textContent = d.ok ? 'Server is working ✔' : 'Server problem'; })
+      .catch(() => { document.getElementById('status').textContent = 'Server not reachable'; });
+  </script>
+</body>
+</html>
