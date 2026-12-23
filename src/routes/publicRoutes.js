@@ -1,10 +1,10 @@
 // Customer URLs
 const express = require('express');
-const router = express.Router();
+const c = require('../controllers/enquiryController');
 
-// Health check (UptimeRobot will call this later)
-router.get('/health', (req, res) => {
-  res.json({ ok: true, app: 'esouk', time: new Date().toISOString() });
-});
+const router = express.Router();
+router.get('/health', c.health);
+router.get('/settings', c.settings);
+router.post('/enquiries', c.createEnquiry);
 
 module.exports = router;

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>E-Souk Admin</title>
+  <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin">
+  <header class="admin-top">
+    <div class="wrap admin-top-inner">
+      <span class="brand"><img src="/images/logo.svg" alt="" width="32" height="32"><span>E-Souk<small>Admin</small></span></span>
+      <button class="btn btn-sm btn-ghost" id="logoutBtn" hidden>Log out</button>
+    </div>
+  </header>
+
+  <!-- Login -->
+  <section class="wrap login" id="loginBox">
+    <form class="form" id="loginForm">
+      <h2>Admin login</h2>
+      <label>Password<input type="password" id="pwd" autocomplete="current-password" required></label>
+      <p class="form-error" id="loginError"></p>
+      <button class="btn btn-full">Log in</button>
+    </form>
+  </section>
+
+  <!-- Dashboard -->
+  <main class="wrap dash" id="dash" hidden>
+    <div class="stats" id="stats"></div>
+    <div class="toolbar">
+      <h2>Enquiries</h2>
+      <div class="filters" id="filters"></div>
+    </div>
+    <div id="list" class="list"></div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

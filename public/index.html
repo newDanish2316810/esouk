@@ -3,27 +3,250 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>E-Souk | IT Software Services</title>
-  <style>
-    body { margin: 0; font-family: Arial, sans-serif; background: #0b3d91; color: #fff;
-           min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; }
-    h1 { font-size: 3rem; margin: 0; }
-    p { opacity: .85; }
-    #status { margin-top: 20px; padding: 8px 16px; background: #fff; color: #0b3d91; border-radius: 6px; display: inline-block; }
-  </style>
+  <title>E-Souk | Website & Software Development, Ranchi</title>
+  <meta name="description" content="E-Souk IT Software Services, Ranchi: business websites, online ordering sites, web and mobile apps, SAP BTP/CAP/Fiori development and IT consulting. Get a free quote.">
+  <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-  <div>
-    <h1>E-Souk</h1>
-    <p>IT Software Services &middot; Code Today, A Better Tomorrow</p>
-    <p>Test page - the real website is coming soon.</p>
-    <div id="status">Checking server...</div>
+
+<!-- Header -->
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">
+      <img src="/images/logo.svg" alt="" width="36" height="36">
+      <span>E-Souk<small>IT Software Services</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#sap">SAP</a>
+      <a href="#process">How we work</a>
+      <a href="#why">Why E-Souk</a>
+      <a href="#contact" class="btn btn-sm">Get a free quote</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
-  <script>
-    fetch('/api/health')
-      .then(r => r.json())
-      .then(d => { document.getElementById('status').textContent = d.ok ? 'Server is working ✔' : 'Server problem'; })
-      .catch(() => { document.getElementById('status').textContent = 'Server not reachable'; });
-  </script>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-text reveal">
+      <span class="pill">Code Today &middot; A Better Tomorrow</span>
+      <h1>Websites that bring your business <span class="grad">more customers</span>.</h1>
+      <p class="lead">We design and build fast, beautiful websites, apps and custom software for businesses in Ranchi and across India.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn">Get a free quote</a>
+        <a href="#services" class="btn btn-ghost">See what we do</a>
+      </div>
+      <ul class="hero-points">
+        <li>Mobile-friendly</li><li>Free consultation</li><li>Support after launch</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="browser">
+        <div class="browser-bar"><i></i><i></i><i></i><span>yourbusiness.in</span></div>
+        <div class="browser-body">
+          <div class="mock-hero"><b></b><b class="short"></b><em></em></div>
+          <div class="mock-cards"><div></div><div></div><div></div></div>
+          <div class="mock-lines"><b></b><b></b><b class="short"></b></div>
+        </div>
+      </div>
+      <div class="float-card fc1"><strong>100%</strong><span>mobile friendly</span></div>
+      <div class="float-card fc2"><span class="dot"></span>Site is live</div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<div class="trust">
+  <div class="wrap trust-inner">
+    <span>Udyam registered</span><span>GST registered</span><span>Based in Ranchi, Jharkhand</span><span>Build &middot; Innovate &middot; Grow</span>
+  </div>
+</div>
+
+<!-- Services -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Everything your business needs online</h2>
+      <p>One team for your website, app and software. No jargon, clear prices, on-time delivery.</p>
+    </div>
+
+    <div class="feature reveal">
+      <div class="feature-text">
+        <span class="tag">Our speciality</span>
+        <h3>Website development</h3>
+        <p>A professional website that looks great on every phone and turns visitors into customers.</p>
+        <ul class="ticks">
+          <li>Business websites for shops, clinics, schools and restaurants</li>
+          <li>Online ordering and booking sites with an admin panel</li>
+          <li>E-commerce stores and website redesign</li>
+          <li>Domain, hosting and business email setup</li>
+          <li>Monthly maintenance and updates</li>
+        </ul>
+        <a href="#contact" class="btn" data-service="Website development">Start my website</a>
+      </div>
+      <div class="feature-art" aria-hidden="true">
+        <div class="phone"><div class="phone-screen"><b></b><b class="short"></b><div class="ph-grid"><i></i><i></i><i></i><i></i></div><em></em></div></div>
+      </div>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M7 9l2 2-2 2M12 13h4"/></svg></div>
+        <h3>Web applications</h3>
+        <p>Dashboards, admin panels, lead and booking systems, Node.js backends and APIs.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+        <h3>Mobile apps</h3>
+        <p>Android and iOS apps for your business, or turn your website into an app.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Custom software</h3>
+        <p>Billing, inventory and staff software built around how your business works.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
+        <h3>IT consulting</h3>
+        <p>Honest advice on the right technology, the real cost and taking your business online.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7"/><circle cx="18" cy="16" r="3"/></svg></div>
+        <h3>Automation & AI</h3>
+        <p>Save hours every week by automating repeat office work, with AI where it helps.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SAP band -->
+<section class="sap" id="sap">
+  <div class="wrap sap-inner reveal">
+    <div>
+      <span class="eyebrow light">For enterprises</span>
+      <h2>SAP development by experienced consultants</h2>
+      <p>We build and extend SAP apps the modern way, keeping your core system clean.</p>
+    </div>
+    <ul class="sap-list">
+      <li><strong>SAP BTP & CAP</strong><span>Cloud apps and services on SAP Business Technology Platform</span></li>
+      <li><strong>Fiori / UI5</strong><span>New Fiori apps and enhancements to existing ones</span></li>
+      <li><strong>Clean-core extensions</strong><span>Extend standard SAP without changing the core</span></li>
+      <li><strong>Integration</strong><span>Connect SAP with your other systems and files</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Process -->
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">How we work</span>
+      <h2>From idea to live in four simple steps</h2>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><span>1</span><h3>Talk</h3><p>Tell us about your business and goals. The first call is free.</p></li>
+      <li class="reveal"><span>2</span><h3>Plan</h3><p>We share a clear plan, timeline and fixed price.</p></li>
+      <li class="reveal"><span>3</span><h3>Build</h3><p>You see progress at every stage and suggest changes.</p></li>
+      <li class="reveal"><span>4</span><h3>Launch & support</h3><p>We put it live and stay with you after launch.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Why -->
+<section class="section alt" id="why">
+  <div class="wrap why">
+    <div class="reveal">
+      <span class="eyebrow">Why E-Souk</span>
+      <h2>A local team with big-company experience</h2>
+      <p>We bring the standards of large SAP and software projects to businesses of every size, with the personal attention of a local partner.</p>
+      <a href="#contact" class="btn">Talk to us</a>
+    </div>
+    <div class="why-grid">
+      <div class="why-item reveal"><h3>Fair, fixed pricing</h3><p>You know the full cost before we start.</p></div>
+      <div class="why-item reveal"><h3>Fast delivery</h3><p>Most business websites go live in 1-2 weeks.</p></div>
+      <div class="why-item reveal"><h3>Modern technology</h3><p>Fast, secure and easy to grow later.</p></div>
+      <div class="why-item reveal"><h3>Real support</h3><p>Call or WhatsApp us; we answer.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact / enquiry -->
+<section class="contact" id="contact">
+  <div class="wrap contact-inner">
+    <div class="contact-info reveal">
+      <span class="eyebrow light">Get a free quote</span>
+      <h2>Tell us what you need</h2>
+      <p>Fill in the form and we will call you back within one working day.</p>
+      <ul class="contact-list">
+        <li><b>Call / WhatsApp</b><a href="tel:+917028910225">+91 70289 10225</a></li>
+        <li><b>Email</b><a href="mailto:hr@e-souk.in">hr@e-souk.in</a></li>
+        <li><b>Office</b><span>Bano Manzil, Hill Side, Ranchi 834001, Jharkhand</span></li>
+      </ul>
+    </div>
+
+    <form class="form reveal" id="enquiryForm" novalidate>
+      <div id="formFields">
+        <div class="row">
+          <label>Your name *<input name="name" maxlength="80" required autocomplete="name"></label>
+          <label>Mobile number *<input name="phone" type="tel" maxlength="16" required autocomplete="tel" placeholder="10-digit number"></label>
+        </div>
+        <div class="row">
+          <label>Email<input name="email" type="email" maxlength="120" autocomplete="email" placeholder="Optional"></label>
+          <label>Business name<input name="business_name" maxlength="100" placeholder="Optional"></label>
+        </div>
+        <div class="row">
+          <label>What do you need? *<select name="service" id="serviceSelect" required><option value="">Choose one</option></select></label>
+          <label>Budget<select name="budget" id="budgetSelect"><option value="">Choose one (optional)</option></select></label>
+        </div>
+        <label>Tell us a little more<textarea name="message" rows="4" maxlength="1000" placeholder="E.g. I need a website for my bakery with online ordering"></textarea></label>
+        <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button type="submit" class="btn btn-full" id="submitBtn">Send enquiry</button>
+        <p class="form-note">We never share your details.</p>
+      </div>
+      <div class="thanks" id="thanks" hidden>
+        <div class="thanks-icon">✓</div>
+        <h3>Thank you!</h3>
+        <p>We have received your enquiry and will call you soon.</p>
+        <p class="ref">Your reference: <strong id="refId"></strong></p>
+        <button type="button" class="btn btn-ghost-dark" id="againBtn">Send another enquiry</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a href="#top" class="brand light"><img src="/images/logo.svg" alt="" width="32" height="32"><span>E-Souk<small>IT Software Services</small></span></a>
+      <p class="muted">Build &middot; Innovate &middot; Grow</p>
+    </div>
+    <div class="footer-cols">
+      <div><b>Services</b><a href="#services">Websites</a><a href="#services">Web & mobile apps</a><a href="#sap">SAP</a><a href="#services">IT consulting</a></div>
+      <div><b>Contact</b><a href="tel:+917028910225">+91 70289 10225</a><a href="mailto:hr@e-souk.in">hr@e-souk.in</a><span>Ranchi 834001, Jharkhand</span></div>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <span>&copy; <span id="year"></span> E-Souk. All rights reserved.</span>
+    <span>GST: 20AKCPA6431B1Z9 &middot; Udyam: UDYAM-JH-20-0144580</span>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/917028910225?text=Hi%20E-Souk%2C%20I%20want%20to%20know%20about%20a%20website" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3z"/></svg>
+</a>
+
+<script src="/js/common.js"></script>
+<script src="/js/main.js"></script>
 </body>
 </html>
